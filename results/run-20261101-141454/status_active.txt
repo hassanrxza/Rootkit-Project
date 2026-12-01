@@ -1,0 +1,8 @@
+kernel=7.2.11-zabbly+
+enabled=1
+lab_dir=/home/hassanraza/dev/OS_Rootkit_Project/lab
+changes=3
+hidden_entries=974
+last_error=0
+pid=57919
+file=target.txt

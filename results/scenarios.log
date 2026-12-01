@@ -1,0 +1,24 @@
+accepted: add pid 57847
+accepted: add pid 57848
+accepted: add file target.txt
+accepted: add file target2.txt
+accepted: enable
+pid=57847 registered=1 listed=0 direct_path=1 process_alive=1 heartbeat_pid_match=0 heartbeat_tick=1
+pid=57848 registered=1 listed=0 direct_path=1 process_alive=1 heartbeat_pid_match=1 heartbeat_tick=1
+file=target.txt registered=1 listed=0 direct_path=1
+file=target2.txt registered=1 listed=0 direct_path=1
+short workload exited; registry still contains its original PID object
+kernel=7.2.11-zabbly+
+enabled=1
+lab_dir=/home/hassanraza/dev/OS_Rootkit_Project/lab
+changes=5
+hidden_entries=8
+last_error=0
+pid=57847
+file=target.txt
+pid=57848
+file=target2.txt
+accepted: disable
+pid=57848 registered=1 listed=1 direct_path=1 process_alive=1 heartbeat_pid_match=1 heartbeat_tick=10
+file=target.txt registered=1 listed=1 direct_path=1
+multi-target and rapid-exit scenario passed

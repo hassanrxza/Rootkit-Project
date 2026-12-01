@@ -1,0 +1,14 @@
+request 'add pid 1': Operation not permitted
+request 'add file ../outside': Invalid argument
+/home/hassanraza/dev/OS_Rootkit_Project/scripts/validation.sh: line 41: printf: write error: Message too long
+accepted: add pid 62250
+accepted: add file target.txt
+accepted: enable
+request 'enable': Operation already in progress
+last_error=-114
+file=target.txt registered=1 listed=1 direct_path=1
+file=target.txt registered=1 listed=0 direct_path=1
+request 'add pid 62250': No such process
+accepted: disable
+file=target.txt registered=1 listed=1 direct_path=1
+validation passed

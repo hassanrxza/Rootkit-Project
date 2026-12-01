@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='940' height='700' viewBox='0 0 940 700'>
+<rect width='940' height='700' fill='white'/>
+<style>text{font-family:Arial,sans-serif;fill:#111827}.title{font-size:20px;font-weight:bold}.label{font-size:14px}.small{font-size:12px;fill:#4b5563}</style>
+<text x='45' y='34' class='title'>Directory enumeration latency</text>
+<rect x='620' y='18' width='14' height='14' fill='#2563eb'/><text x='641' y='30' class='small'>median</text><rect x='730' y='18' width='14' height='14' fill='#ea580c'/><text x='751' y='30' class='small'>95th percentile</text>
+<text x='45' y='75' class='title'>/proc</text>
+<text x='45' y='97' class='small'>Scale: 0–3310 μs</text>
+<line x1='55' y1='295' x2='880' y2='295' stroke='#555'/>
+<rect x='110' y='280' width='60' height='15' fill='#2563eb'/>
+<rect x='180' y='130' width='60' height='165' fill='#ea580c'/>
+<text x='110' y='317' class='label'>absent</text>
+<text x='110' y='335' class='small'>304.0 / 3310.4 μs</text>
+<rect x='370' y='281' width='60' height='14' fill='#2563eb'/>
+<rect x='440' y='197' width='60' height='98' fill='#ea580c'/>
+<text x='370' y='317' class='label'>inactive</text>
+<text x='370' y='335' class='small'>293.7 / 1971.2 μs</text>
+<rect x='630' y='274' width='60' height='21' fill='#2563eb'/>
+<rect x='700' y='196' width='60' height='99' fill='#ea580c'/>
+<text x='630' y='317' class='label'>active</text>
+<text x='630' y='335' class='small'>426.6 / 1998.5 μs</text>
+<text x='45' y='390' class='title'>lab directory</text>
+<text x='45' y='412' class='small'>Scale: 0–66 μs</text>
+<line x1='55' y1='610' x2='880' y2='610' stroke='#555'/>
+<rect x='110' y='572' width='60' height='38' fill='#2563eb'/>
+<rect x='180' y='531' width='60' height='79' fill='#ea580c'/>
+<text x='110' y='632' class='label'>absent</text>
+<text x='110' y='650' class='small'>15.3 / 31.7 μs</text>
+<rect x='370' y='568' width='60' height='42' fill='#2563eb'/>
+<rect x='440' y='445' width='60' height='165' fill='#ea580c'/>
+<text x='370' y='632' class='label'>inactive</text>
+<text x='370' y='650' class='small'>16.9 / 65.8 μs</text>
+<rect x='630' y='545' width='60' height='65' fill='#2563eb'/>
+<rect x='700' y='484' width='60' height='126' fill='#ea580c'/>
+<text x='630' y='632' class='label'>active</text>
+<text x='630' y='650' class='small'>25.9 / 50.5 μs</text>
+<text x='45' y='686' class='small'>30 samples per state; VM conditions and entry counts are in summary.csv.</text>
+</svg>

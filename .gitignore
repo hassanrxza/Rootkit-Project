@@ -1,0 +1,17 @@
+/lab/
+/scripts/
+/kernel_packages/
+/results/pilot/
+/osrkctl
+/osrk_workload
+/osrk_bench
+/osrk_report
+/osrk_throughput
+/module/.*.cmd
+/module/.*.d
+/module/*.o
+/module/*.ko
+/module/*.mod
+/module/*.mod.c
+/module/*.symvers
+/module/modules.order

@@ -1,0 +1,7 @@
+state,directory,repetitions,entries_min,entries_max,median_ns,p95_ns,median_overhead_pct
+absent,/home/hassanraza/dev/OS_Rootkit_Project/lab,30,7,7,15332,31705,0.0
+active,/home/hassanraza/dev/OS_Rootkit_Project/lab,30,6,6,25944,50550,69.2
+loaded_inactive,/home/hassanraza/dev/OS_Rootkit_Project/lab,30,7,7,16875,65754,10.1
+absent,/proc,30,377,378,304035,3310442,0.0
+active,/proc,30,378,378,426608,1998512,40.3
+loaded_inactive,/proc,30,379,380,293685,1971183,-3.4
